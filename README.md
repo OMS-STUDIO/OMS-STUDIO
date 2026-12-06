@@ -20,7 +20,7 @@
 
 ## Open source
 
-[**OMS Turntable 360°**](https://github.com/OMS-STUDIO/oms-turntable-addon) — Blender addon for multi-object 360° turntables with MP4 or PNG export
+[**OMS  360°**](https://github.com/OMS-STUDIO/oms-turntable-addon) — Blender addon for multi-object 360° with MP4 or PNG export
 
 ## Tools
 
