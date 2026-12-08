@@ -1,26 +1,25 @@
 <div align="center">
 
-<img src="https://github.com/OMS-STUDIO.png" width="140" alt="OMS Studio logo" />
+<img src="assets/banner.png" width="100%" alt="OMS Studio: jewelry, custom weapons, MLOs and scripts for FiveM" />
 
-# OMS Studio
+### FiveM creator & 3D artist. Custom content for GTA V roleplay servers.
 
-**FiveM creator & 3D artist — custom content for GTA V roleplay servers**
-
-[Website](https://www.omstudio.shop) · [YouTube](https://www.youtube.com/@oms__studio-FIVEM) · [Discord](https://discord.gg/s7EeCyVrZK) · [TikTok](https://www.tiktok.com/@oms__studio) · [Instagram](https://www.instagram.com/oms__studio)
+[Website](https://www.omstudio.shop) · [Tebex](https://omstudiofivem.tebex.io) · [YouTube](https://www.youtube.com/@oms__studio-FIVEM) · [Discord](https://discord.gg/s7EeCyVrZK) · [TikTok](https://www.tiktok.com/@oms__studio) · [Instagram](https://www.instagram.com/oms__studio)
 
 </div>
 
 ## What I make
 
-**MLOs & mapping** — custom interiors and exteriors for FiveM<br>
-**Weapons** — add-on weapon packs<br>
-**Clothing & jewelry** — custom streetwear and chains<br>
-**Scripts** — FiveM resources and server tools<br>
-**Motion design** — trailers and short-form videos
+**Jewelry**: chains, pendants and grillz with VVS and glow effects<br>
+**Weapons**: themed add-on weapon packs<br>
+**MLOs & mapping**: custom interiors and exteriors<br>
+**Clothing**: custom streetwear<br>
+**Scripts**: FiveM resources and server tools<br>
+**Motion design**: trailers and short videos
 
 ## Open source
 
-[**OMS  360°**](https://github.com/OMS-STUDIO/oms-turntable-addon) — Blender addon for multi-object 360° with MP4 or PNG export
+[**OMS 360°**](https://github.com/OMS-STUDIO/OMS-360-Blender-Addon): Blender add-on for a 360° turntable of one or several objects, MP4 or PNG export. Free.
 
 ## Tools
 
