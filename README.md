@@ -2,15 +2,9 @@
 
 <img src="assets/banner.png" width="100%" alt="OMS Studio: jewelry, custom weapons, MLOs and scripts for FiveM" />
 
-<img src="assets/logo.gif" width="420" alt="OMS logo" />
-
 ### FiveM creator & 3D artist. Custom content for GTA V roleplay servers.
 
 [Website](https://www.omstudio.shop) · [Tebex](https://omstudiofivem.tebex.io) · [YouTube](https://www.youtube.com/@oms__studio-FIVEM) · [Discord](https://discord.gg/s7EeCyVrZK) · [TikTok](https://www.tiktok.com/@oms__studio) · [Instagram](https://www.instagram.com/oms__studio)
-
-<br><br>
-
-<img src="assets/fashion.gif" width="100%" alt="OMS Studio overlay" />
 
 </div>
 
@@ -30,3 +24,9 @@
 ## Tools
 
 `Blender` · `Sollumz` · `CodeWalker` · `3ds Max` · `Lua` · `Python`
+
+<div align="center">
+
+<img src="assets/fashion.gif" width="100%" alt="OMS Studio overlay" />
+
+</div>
