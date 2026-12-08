@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="OMS Studio: jewelry, custom weapons, MLOs and scripts for FiveM" />
 
 ### FiveM creator & 3D artist. Custom content for GTA V roleplay servers.
 
