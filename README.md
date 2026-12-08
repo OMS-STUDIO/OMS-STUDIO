@@ -8,6 +8,10 @@
 
 [Website](https://www.omstudio.shop) · [Tebex](https://omstudiofivem.tebex.io) · [YouTube](https://www.youtube.com/@oms__studio-FIVEM) · [Discord](https://discord.gg/s7EeCyVrZK) · [TikTok](https://www.tiktok.com/@oms__studio) · [Instagram](https://www.instagram.com/oms__studio)
 
+<br><br>
+
+<img src="assets/fashion.gif" width="100%" alt="OMS Studio overlay" />
+
 </div>
 
 ## What I make
